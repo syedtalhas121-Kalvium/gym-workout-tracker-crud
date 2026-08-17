@@ -38,3 +38,4 @@ I kept forgetting what weight I lifted last session for each exercise and always
    npm start
    ```
 4. Open `frontend/index.html` in your browser or serve it locally.
+
